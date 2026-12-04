@@ -1,4 +1,4 @@
-# LG webOS TV → USB DAC: internal audio tap findings
+# LG webOS TV USB DAC: internal audio tap findings
 
 Getting a rooted LG TV's own audio mix out to a USB DAC, and then measuring exactly what comes out.
 
@@ -31,8 +31,6 @@ I have an Insignia stereo amp in the gaming room and didn't want to permanently 
 | TV | SoC | webOS | Kernel | MARS | Tap | Status |
 |---|---|---|---|---|---|---|
 | LG OLED42C6PUA | `o26` (LG) | 11.2.0 build 3519 (webOS 26) | 6.12.44 | no | `hw:0,13` | ✅ working, **bit-perfect** at 24/48 |
-| LG B5 (48") | `k24n` (Realtek) | 10.1.0 build 38 (webOS 25) | 5.4.268 | yes | `hw:0,13` `MARS CAPTURE_TEST` (expected) | 🔍 survey done, capture not tested yet |
-| LG C5 | ? | ? | ? | ? | ? | ⏳ not surveyed yet |
 
 Surveyed a TV of your own? Open an issue or PR with the output of `scripts/survey.sh` (and a probe, if you're feeling brave).
 
