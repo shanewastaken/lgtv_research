@@ -1,0 +1,5 @@
+#!/bin/sh
+# webosbrew init hook: install to /var/lib/webosbrew/init.d/99-autodac
+killall auto-dac.sh arecord aplay >/dev/null 2>&1
+/home/root/auto-dac.sh </dev/null >/dev/null 2>&1 &
+exit 0
